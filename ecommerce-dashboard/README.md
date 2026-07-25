@@ -1,4 +1,14 @@
-## 🛒 E-Commerce Sales Dashboard
+<h2 align="center">🛒 E-Commerce Sales Dashboard</h2>
+
+<p align="center">
+<a href="https://app.powerbi.com/view?r=eyJrIjoiN2UyZTBlNDYtNjg3OC00OGJjLWE2M2ItYjg4ZTc2MTg3YzIwIiwidCI6ImE4ZmI4OGE5LThlNDAtNGIxNS1iNjZiLTNlMDFiODEwMzVjMiJ9" target="_blank">
+<img src="https://img.shields.io/badge/🚀_View_Live_Dashboard-0078D4?style=for-the-badge&logo=powerbi&logoColor=white"/>
+</a>
+</p>
+
+<p align="center"><i>Explore interactive insights in real-time</i></p>
+
+---
 
 <table align="center">
 <tr>
@@ -15,18 +25,21 @@
 
 <td align="center">
 <img src="https://github.com/user-attachments/assets/64ce33c6-33f0-4a61-88eb-641156670358" width="400"/><br>
-<b>Product & Customer analysis</b>
+<b>Product & Customer Analysis</b>
 </td>
 
 </tr>
 </table>
+
 ---
 
 ## 📌 Business Problem
 
 An e-commerce company is experiencing strong sales growth, but leadership is concerned about **declining profitability and uneven performance** across products, customers, and regions.
 
-### 🎯 Objective
+---
+
+## 🎯 Objective
 
 - Evaluate sales and profit trends  
 - Identify high and low-performing products  
@@ -188,7 +201,3 @@ Implementing these recommendations can:
 - Insight Generation & Strategic Thinking  
 
 ---
-
-
-## 🔗 Live Dashboard  
-https://app.powerbi.com/view?r=eyJrIjoiN2UyZTBlNDYtNjg3OC00OGJjLWE2M2ItYjg4ZTc2MTg3YzIwIiwidCI6ImE4ZmI4OGE5LThlNDAtNGIxNS1iNjZiLTNlMDFiODEwMzVjMiJ9
