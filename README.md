@@ -1,18 +1,81 @@
+<h1 align="center">Hi 👋, I'm Ajay Kumar</h1>
+<h3 align="center">🚀 Data Analyst | Power BI Developer | Turning Data into Business Decisions</h3>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ajay-powerplatformdeveloper) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ajaykumar13302@gmail.com) 
-
-# 💻 Tech Stack:
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ajaykumar13302&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Ajaykumar13302&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ajaykumar13302&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+I build <b>business-ready dashboards</b> that solve real company problems across HR, Finance, and E-commerce.
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ajaykumar13302&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧠 My Portfolio = One Business Story
+
+Instead of random projects, I built a **connected business ecosystem**:
+
+- 👥 HR hires employees  
+- 💰 Finance manages cost & profit  
+- 🛒 E-commerce generates revenue  
+
+👉 Together, they answer:
+<b>"Is the business actually profitable and scalable?"</b>
+
+---
+
+# 🚀 Live Portfolio Dashboards
+
+## 👥 HR Analytics Dashboard
+[![View HR Dashboard](https://img.shields.io/badge/View-HR_Dashboard-28a745?style=for-the-badge)](https://github.com/Ajaykumar13302/Ajaykumar13302/tree/main/hr-analytics-dashboard)
+
+✔ Attrition Analysis  
+✔ Employee Performance  
+✔ Hiring Insights  
+
+---
+
+## 💰 Financial Analytics Dashboard
+[![View Finance Dashboard](https://img.shields.io/badge/View-Finance_Dashboard-ffc107?style=for-the-badge)](https://github.com/Ajaykumar13302/Ajaykumar13302/tree/main/financial-dashboard)
+
+✔ Profit & Loss Tracking  
+✔ Cost Optimization  
+✔ Revenue vs Expenses  
+
+---
+
+## 🛒 E-commerce Analytics Dashboard
+[![View Ecommerce Dashboard](https://img.shields.io/badge/View-Ecommerce_Dashboard-007bff?style=for-the-badge)](https://github.com/Ajaykumar13302/Ajaykumar13302/tree/main/ecommerce-dashboard)
+
+✔ Sales Performance  
+✔ Customer Behavior  
+✔ Product Insights  
+
+---
+
+# 🔥 What Makes Me Different
+
+✅ I don’t just build dashboards  
+✅ I solve **business problems end-to-end**  
+✅ I connect data across departments  
+
+---
+
+# 💻 Tech Stack
+
+<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p>
+<a href="https://linkedin.com/in/ajay-powerplatformdeveloper">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:ajaykumar13302@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
+</p>
