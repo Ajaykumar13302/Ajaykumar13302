@@ -1,10 +1,21 @@
-## 💰 Financial Reporting Dashboard
+<h2 align="center">💰 Financial Reporting Dashboard</h2>
+
+<p align="center">
+<a href="https://app.powerbi.com/view?r=eyJrIjoiYmJmZTQyNDktOWNjYi00N2ZlLThhMzEtMzk4N2E3NGY3NDVlIiwidCI6ImE4ZmI4OGE5LThlNDAtNGIxNS1iNjZiLTNlMDFiODEwMzVjMiJ9" target="_blank">
+<img src="https://img.shields.io/badge/🚀_View_Live_Dashboard-0078D4?style=for-the-badge&logo=powerbi&logoColor=white"/>
+</a>
+</p>
+
+<p align="center"><i>Analyze profitability, liquidity, and financial risks in real-time</i></p>
+
+---
 
 ## 🔥 One-Line Summary
 
 📊 Built an end-to-end financial analytics dashboard to evaluate profitability, liquidity, and operational efficiency, uncovering key risks in cost management, receivables, and customer concentration.
 
 ---
+
 ## 🧠 Project Overview
 
 This project presents a comprehensive financial analysis of a mid-sized business using an interactive Power BI dashboard.
@@ -28,7 +39,7 @@ This dashboard enables stakeholders to make **data-driven decisions** by identif
 </td>
 
 <td align="center">
-<img src="https://github.com/user-attachments/assets/caec7787-8fc9-4947-b331-52aaebde37ca" width ="300" /><br>
+<img src="https://github.com/user-attachments/assets/caec7787-8fc9-4947-b331-52aaebde37ca" width="300"/><br>
 <b>Revenue Insights</b>
 </td>
 
@@ -55,6 +66,8 @@ This dashboard enables stakeholders to make **data-driven decisions** by identif
 </td>
 </tr>
 </table>
+
+---
 
 ## 🎯 Business Problem
 
@@ -178,8 +191,4 @@ The business has **customer concentration risk** — dependency on a few key cli
 - Data Storytelling & Business Interpretation  
 - KPI Design & Dashboarding  
 
----
-
-## 🔗 Live Dashboard  
-https://app.powerbi.com/view?r=eyJrIjoiYmJmZTQyNDktOWNjYi00N2ZlLThhMzEtMzk4N2E3NGY3NDVlIiwidCI6ImE4ZmI4OGE5LThlNDAtNGIxNS1iNjZiLTNlMDFiODEwMzVjMiJ9
 ---
