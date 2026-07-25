@@ -1,4 +1,12 @@
-## 👥 HR Analytics Dashboard
+<h2 align="center">👥 HR Analytics Dashboard</h2>
+
+<p align="center">
+<a href="https://app.powerbi.com/view?r=eyJrIjoiNzIxMjNiNmQtODU4MS00NjRkLWIyOTktYzQzNTZmMTViZDhiIiwidCI6ImE4ZmI4OGE5LThlNDAtNGIxNS1iNjZiLTNlMDFiODEwMzVjMiJ9" target="_blank">
+<img src="https://img.shields.io/badge/🚀_View_Live_Dashboard-28a745?style=for-the-badge&logo=powerbi&logoColor=white"/>
+</a>
+</p>
+
+<p align="center"><i>Analyze workforce trends and improve employee retention</i></p>
 
 <table align="center">
 <tr>
@@ -144,7 +152,6 @@ By leveraging this dashboard, the organization can:
 
 ---
 
-## 🔗 Live Dashboard  
-https://app.powerbi.com/view?r=eyJrIjoiNzIxMjNiNmQtODU4MS00NjRkLWIyOTktYzQzNTZmMTViZDhiIiwidCI6ImE4ZmI4OGE5LThlNDAtNGIxNS1iNjZiLTNlMDFiODEwMzVjMiJ9
+## ⭐ Support  
 
----
+If you like this project, don’t forget to ⭐ the repository!
