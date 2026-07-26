@@ -87,7 +87,7 @@ The company is experiencing:
 ### 💰 Income Statement Insights
 
 #### 🔍 Key Insights:
-- Total Revenue remained relatively stable (~$56K), indicating limited growth  
+- Total Revenue remained relatively stable , indicating limited growth  
 - Cost of Goods Sold (COGS) increased significantly → impacting margins  
 - Gross Profit improved slightly but not proportionate to revenue  
 - Certain cost components (Subcontractors, Materials) show major spikes  
